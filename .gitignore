@@ -1,8 +1,5 @@
 # Modelos pesados de Deep Learning y Machine Learning
-models/**/*.keras
-models/**/*.joblib
-models/**/*.json
-models/**/*.txt
+models
 
 # Archivos de datos y datasets intermedios
 data/*.csv
