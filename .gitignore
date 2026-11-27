@@ -3,7 +3,6 @@ models
 
 # Archivos de datos y datasets intermedios
 data/*.csv
-datos_demanda/demanda_horaria_reconstruida.csv
 
 # Archivos temporales de Python y Jupyter Notebooks
 .ipynb_checkpoints/
